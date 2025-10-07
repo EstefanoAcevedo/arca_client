@@ -1,0 +1,28 @@
+# Ignorar entorno y configuración sensible
+.env
+.env.local
+.env.*.local
+
+# Ignorar certificados y claves privadas
+*.crt
+*.key
+certs/
+services/*.crt
+services/*.key
+
+# Ignorar dependencias y caches
+/vendor/
+/composer.lock
+
+# Ignorar archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs y caché
+*.log
+/tmp/
+.cache/
+
+# Ignorar archivos de autenticación generados
+TRA.xml
+TA.json
